@@ -46,60 +46,108 @@ input,select,textarea{width:100%;padding:.65rem;border:1px solid #cfc4a3;border-
 .contact a{color:var(--gold)}
 .wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:9}
 footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
+
+nav{overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch}
+.langbtn{position:absolute;top:14px;inset-inline-end:14px;background:var(--gold);color:var(--green);border:none;border-radius:999px;padding:.45rem 1rem;font-weight:bold;cursor:pointer;font-size:.95rem}
+header{position:relative}
+body.urdu{font-family:'Noto Nastaliq Urdu','Urdu Typesetting',serif;line-height:2.1}
+body.urdu .card p,body.urdu .about p{font-size:1.02rem}
+.quizbox{background:#fff;border-radius:12px;padding:1.6rem;border:1px solid #e5dcc3}
+.quizbox .q{margin-bottom:1.2rem}
+.quizbox .q p{font-weight:bold;color:var(--green);margin-bottom:.4rem}
+.quizbox label{display:block;font-weight:normal;color:var(--ink);margin:.25rem 0;cursor:pointer}
+.quizbox label.correct{background:#dff3e4;border-radius:6px;padding:.15rem .4rem}
+.quizbox label.wrong{background:#fbe0e0;border-radius:6px;padding:.15rem .4rem}
+#quizResult{font-size:1.15rem;font-weight:bold;color:var(--green);margin-top:1rem}
+details{background:#fff;border:1px solid #e5dcc3;border-radius:10px;padding:1rem 1.2rem;margin-bottom:.7rem}
+summary{font-weight:bold;color:var(--green);cursor:pointer}
+details p{color:var(--muted);margin-top:.5rem}
+.newsdate{color:var(--gold);font-weight:bold;font-size:.88rem}
+#dailyAnswer{display:none;margin-top:.6rem;font-weight:bold;color:var(--green)}
+img{max-width:100%;height:auto}
 @media(max-width:560px){header h1{font-size:1.9rem}nav a{margin:0 .35rem;font-size:.82rem}}
 </style>
 </head>
 <body>
 <header>
+<button class="langbtn" id="langBtn" type="button">اردو</button>
 <img src="logo.png" alt="Wajeeha Foundation logo">
 <h1>Wajeeha Foundation</h1>
-<div class="tag">Learn. Create. Earn.</div>
-<p class="sub">Schooling, evening coaching, digital learning and digital skills — in the classroom, online, and through our own educational apps.</p>
-<a class="btn" href="#admission">Apply for Admission</a>
-<a class="btn alt" href="https://wa.me/923165996229?text=Assalamualaikum!%20I%20want%20information%20about%20Wajeeha%20Foundation.">WhatsApp Us</a>
+<div class="tag" data-i18n="tagline">Learn. Create. Earn.</div>
+<p class="sub" data-i18n="heroSub">Schooling, evening coaching, digital learning and digital skills — in the classroom, online, and through our own educational apps.</p>
+<a class="btn" href="#admission" data-i18n="apply">Apply for Admission</a>
+<a class="btn alt" href="https://wa.me/923165996229?text=Assalamualaikum!%20I%20want%20information%20about%20Wajeeha%20Foundation." data-i18n="waUs">WhatsApp Us</a>
 </header>
 <nav>
-<a href="#about">About</a><a href="#programs">Programs</a><a href="#fees">Fees</a><a href="#results">Results</a><a href="#gallery">Gallery</a><a href="#videos">Videos</a><a href="#apps">Apps</a><a href="#admission">Admission</a><a href="#contact">Contact</a>
+<a href="#about" data-i18n="navAbout">About</a><a href="#news" data-i18n="navNews">News</a><a href="#programs" data-i18n="navPrograms">Programs</a><a href="courses.html" data-i18n="navCourses">Courses</a><a href="#fees" data-i18n="navFees">Fees</a><a href="#quiz" data-i18n="navQuiz">Quiz</a><a href="#daily" data-i18n="navDaily">Daily MCQ</a><a href="#results" data-i18n="navResults">Results</a><a href="#gallery" data-i18n="navGallery">Gallery</a><a href="#videos" data-i18n="navVideos">Videos</a><a href="#apps" data-i18n="navApps">Apps</a><a href="founder.html" data-i18n="navFounder">Founder</a><a href="#faq" data-i18n="navFaq">FAQ</a><a href="#admission" data-i18n="navAdmission">Admission</a><a href="#contact" data-i18n="navContact">Contact</a>
 </nav>
 <main>
-<section id="about"><h2>About Us</h2>
-<div class="about"><p>Wajeeha Foundation is an educational organisation in Pakistan, founded by <strong>Wajeeha Kiran</strong> — educator, software engineer, teacher trainer and mathematics educator.</p>
-<p style="margin-top:.8rem">We help students learn in person and online, in Pakistan and internationally, combining strong classroom teaching with modern digital tools and apps built by the Foundation itself.</p></div></section>
+<section id="about"><h2 data-i18n="hAbout">About Us</h2>
+<div class="about"><p data-i18n="about1">Wajeeha Foundation is an educational organisation in Pakistan, founded by <strong>Wajeeha Kiran</strong> — educator, software engineer, teacher trainer and mathematics educator.</p>
+<p style="margin-top:.8rem" data-i18n="about2">We help students learn in person and online, in Pakistan and internationally, combining strong classroom teaching with modern digital tools and apps built by the Foundation itself.</p><p style="margin-top:.8rem"><a class="btn" href="founder.html" data-i18n="meetFounder">Meet Our Founder</a> <a class="btn" href="courses.html" data-i18n="viewCourses">View Courses</a></p></div></section>
 
-<section id="programs"><h2>Our Programs</h2><div class="grid">
+
+<section id="news"><h2 data-i18n="hNews">News &amp; Announcements</h2><div class="grid">
+<div class="card"><p class="newsdate">30 December 2026</p><h3>Admissions Open</h3><p>Admissions are open for schooling (Playgroup – Class 10), evening coaching up to FSc, digital learning and digital skills courses. Apply through the admission form below or on WhatsApp.</p></div>
+<div class="card"><p class="newsdate">30 December 2026</p><h3>Our Website Is Live</h3><p>The official Wajeeha Foundation website is now live with programs, courses, apps, free notes and online admission.</p></div>
+<div class="card"><p class="newsdate">30 December 2026</p><h3>Daily Quiz Started</h3><p>Try our new online quiz and daily MCQ on this page — a new question and study tip every day.</p></div>
+<div class="card"><p class="newsdate">30 December 2026</p><h3>Digital Skills Courses</h3><p>Learn AI tools, graphic design, video editing and office skills. Timings 8:00 AM – 10:00 PM; fees are finalised on contact.</p></div>
+</div></section>
+
+<section id="programs"><h2 data-i18n="hPrograms">Our Programs</h2><div class="grid">
 <div class="card"><h3>Schooling</h3><p>Playgroup to Class 10, concept-based teaching with regular assessment.</p></div>
 <div class="card"><h3>Evening Coaching</h3><p>Focused coaching up to FSc for board-exam success.</p></div>
 <div class="card"><h3>Digital Learning</h3><p>Online and in-person learning for students in Pakistan and abroad.</p></div>
 <div class="card"><h3>Digital Skills</h3><p>AI tools, graphic design, video editing and office skills for earning and careers.</p></div>
 </div></section>
 
-<section id="fees"><h2>Fees, Timings &amp; Location</h2><div class="grid">
+<section id="fees"><h2 data-i18n="hFees">Fees, Timings &amp; Location</h2><div class="grid">
 <div class="card"><h3>Schooling</h3><p>Playgroup – Class 10<br>Timings: 8:00 AM – 10:00 PM<br>Fees are finalised on contact — call or WhatsApp us.</p></div>
 <div class="card"><h3>Evening Coaching</h3><p>Up to FSc, evening batches<br>Timings: 8:00 AM – 10:00 PM<br>Fees are finalised on contact — call or WhatsApp us.</p></div>
 <div class="card"><h3>Digital Skills</h3><p>AI tools, design, video editing, office skills<br>Timings: 8:00 AM – 10:00 PM<br>Fees are finalised on contact — call or WhatsApp us.</p></div>
 <div class="card"><h3>Location</h3><p>Rawalpindi, Pakistan<br><a href="https://www.google.com/maps/search/Rawalpindi">Open in Google Maps</a><br>Call / WhatsApp: <a href="tel:+923165996229">0316 5996229</a></p></div>
 </div></section>
 
-<section id="results"><h2>Results &amp; Achievements</h2><div class="grid">
+<section id="results"><h2 data-i18n="hResults">Results &amp; Achievements</h2><div class="grid">
 <div class="card"><h3>Board-Focused Preparation</h3><p>Chapter tests, revision plans and past-paper practice for Grade 9–12 board exams.</p></div>
 <div class="card"><h3>Our Own MCQ Banks</h3><p>Tens of thousands of MCQs prepared by the Foundation for Grades 8–12 and government job tests.</p></div>
 <div class="card"><h3>Digital Classrooms</h3><p>Smart, interactive lessons where students see concepts come alive, not just copy them.</p></div>
 </div></section>
 
-<section id="gallery"><h2>Gallery</h2><div class="grid">
-<div class="card"><img src="gallery-classroom.webp" alt="Smart classroom" style="width:100%;border-radius:8px"><h3>Smart Classrooms</h3><p>Interactive lessons in our classrooms.</p></div>
-<div class="card"><img src="gallery-primary.webp" alt="Primary students learning" style="width:100%;border-radius:8px"><h3>Primary Learning</h3><p>Playgroup to Class 10, learning with joy.</p></div>
-<div class="card"><img src="gallery-coaching.webp" alt="Evening coaching" style="width:100%;border-radius:8px"><h3>Evening Coaching</h3><p>Board-exam focused coaching up to FSc.</p></div>
-<div class="card"><img src="gallery-digital.webp" alt="Digital skills lab" style="width:100%;border-radius:8px"><h3>Digital Skills Lab</h3><p>AI tools, design and video editing.</p></div>
+<section id="gallery"><h2 data-i18n="hGallery">Gallery</h2><div class="grid">
+<div class="card"><img loading="lazy" src="gallery-classroom.webp" alt="Smart classroom" style="width:100%;border-radius:8px"><h3>Smart Classrooms</h3><p>Interactive lessons in our classrooms.</p></div>
+<div class="card"><img loading="lazy" src="gallery-primary.webp" alt="Primary students learning" style="width:100%;border-radius:8px"><h3>Primary Learning</h3><p>Playgroup to Class 10, learning with joy.</p></div>
+<div class="card"><img loading="lazy" src="gallery-coaching.webp" alt="Evening coaching" style="width:100%;border-radius:8px"><h3>Evening Coaching</h3><p>Board-exam focused coaching up to FSc.</p></div>
+<div class="card"><img loading="lazy" src="gallery-digital.webp" alt="Digital skills lab" style="width:100%;border-radius:8px"><h3>Digital Skills Lab</h3><p>AI tools, design and video editing.</p></div>
 </div>
 <p style="margin-top:1rem">More on <a href="https://www.instagram.com/wajeehafoundation">Instagram</a> · <a href="https://www.facebook.com/wajeehafoundation">Facebook</a> · <a href="https://whatsapp.com/channel/0029VbDJ3tBDDmFcljuqDs06">WhatsApp Channel</a></p></section>
 
-<section id="videos"><h2>Watch &amp; Learn</h2><div class="grid">
+<section id="videos"><h2 data-i18n="hVideos">Watch &amp; Learn</h2><div class="grid">
 <div class="video"><iframe src="https://www.youtube.com/embed/BpXU-6DTGtA" title="Claude for Students" allowfullscreen loading="lazy"></iframe></div>
 <div class="video"><iframe src="https://www.youtube.com/embed/KakiyklNsjI" title="NotebookLM for Students" allowfullscreen loading="lazy"></iframe></div>
 </div></section>
 
-<section id="apps"><h2>Our Educational Apps</h2><div class="grid">
+
+<section id="quiz"><h2 data-i18n="hQuiz">Online Quiz</h2>
+<div class="quizbox">
+<p data-i18n="quizIntro" style="margin-bottom:1rem;color:var(--muted)">Answer all 10 questions, then tap Check Score. Maths, Science, English and General Knowledge.</p>
+<form id="quizForm"></form>
+<button class="btn" type="button" id="quizCheck" data-i18n="checkScore">Check Score</button>
+<button class="btn" type="button" id="quizRetake" data-i18n="retake" style="display:none">Retake Quiz</button>
+<div id="quizResult" role="status"></div>
+</div></section>
+
+<section id="daily"><h2 data-i18n="hDaily">Daily MCQ &amp; Study Tip</h2>
+<div class="quizbox">
+<p class="newsdate" id="dailyDate"></p>
+<p id="dailyQ" style="font-weight:bold;color:var(--green);margin:.6rem 0"></p>
+<div id="dailyOpts"></div>
+<button class="btn" type="button" id="dailyReveal" data-i18n="showAnswer">Show Answer</button>
+<div id="dailyAnswer"></div>
+<p style="margin-top:1.2rem"><strong data-i18n="studyTip">Study Tip of the Day:</strong> <span id="dailyTip"></span></p>
+</div></section>
+
+<section id="apps"><h2 data-i18n="hApps">Our Educational Apps</h2><div class="grid">
 <div class="card"><h3>Topper's Choice MCQs</h3><p>Grade 8, 9, 10, 11 and 12 board-exam MCQ practice.</p></div>
 <div class="card"><h3>PPSC / FPSC / Govt Jobs MCQs</h3><p>Past-paper style practice for government job tests.</p></div>
 <div class="card"><h3>Math City</h3><p>A learning game where children build a city by solving maths problems.</p></div>
@@ -108,16 +156,29 @@ footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
 <div class="card"><h3>Quran Majeed</h3><p>15 and 16 line Quran with Kanzul Iman translation.</p></div>
 </div></section>
 
-<section id="notes"><h2>Free Notes &amp; Downloads</h2>
+<section id="notes"><h2 data-i18n="hNotes">Free Notes &amp; Downloads</h2>
 <div class="about"><p>Free study tips, revision method and board-exam guidance for every student.</p>
 <p style="margin-top:.8rem"><a class="btn" href="notes.html">Open Free Study Notes</a></p></div></section>
 
-<section id="sponsor"><h2>Sponsor a Student</h2>
+<section id="sponsor"><h2 data-i18n="hSponsor">Sponsor a Student</h2>
 <div class="about"><p>Help a deserving student continue their education. Sponsor a student's schooling, coaching or digital-skills course and change a family's future.</p>
 <p style="margin-top:.8rem"><a class="btn" href="https://wa.me/923165996229?text=Assalamualaikum!%20I%20want%20to%20sponsor%20a%20student%20at%20Wajeeha%20Foundation.">Sponsor on WhatsApp</a>
 <a class="btn" href="mailto:wajeehafoundation@gmail.com?subject=Sponsor%20a%20Student">Sponsor by Email</a></p></div></section>
 
-<section id="admission"><h2>Admission Form</h2>
+
+<section id="faq"><h2 data-i18n="hFaq">Frequently Asked Questions</h2>
+<details><summary>How can I get admission for my child?</summary><p>Fill the admission form on this page or message us on WhatsApp at 0316 5996229. We will contact you with the next steps.</p></details>
+<details><summary>What are the timings?</summary><p>Our timings are 8:00 AM – 10:00 PM for schooling, evening coaching and digital skills courses.</p></details>
+<details><summary>What are the fees?</summary><p>Fees are finalised on contact, because they depend on the class and program. Call or WhatsApp us at 0316 5996229 for exact fees.</p></details>
+<details><summary>Are online classes available?</summary><p>Yes. Our Digital Learning program is online and in-person, for students in Pakistan and internationally.</p></details>
+<details><summary>Where are you located?</summary><p>We are in Rawalpindi, Pakistan. Message us on WhatsApp for the exact location and directions.</p></details>
+<details><summary>Which digital skills courses do you offer?</summary><p>AI tools, graphic design, video editing and office skills — practical courses for earning and careers.</p></details>
+<details><summary>Which apps has the Foundation made?</summary><p>Topper's Choice MCQs (Grades 8–12), PPSC/FPSC/Govt Jobs MCQs, Math City, Wajeeha AI, class-wise learning apps and Quran Majeed.</p></details>
+<details><summary>Can I sponsor a student?</summary><p>Yes. Use the Sponsor a Student section above or message us on WhatsApp and we will guide you.</p></details>
+<details><summary>How do I contact the Foundation?</summary><p>Call or WhatsApp 0316 5996229, or email wajeehafoundation@gmail.com.</p></details>
+</section>
+
+<section id="admission"><h2 data-i18n="hAdmission">Admission Form</h2>
 <div class="formbox">
 <form id="adm">
 <label>Student Name</label><input id="sname" required>
@@ -130,7 +191,7 @@ footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
 <button class="btn" type="button" id="emailBtn">Send by Email</button>
 </form></div></section>
 
-<section id="contact"><div class="contact"><h2>Contact Us</h2>
+<section id="contact"><div class="contact"><h2 data-i18n="hContact">Contact Us</h2>
 <p>Call / WhatsApp: <a href="tel:+923165996229">0316 5996229</a></p>
 <p style="margin-top:.5rem">Email: <a href="mailto:wajeehafoundation@gmail.com">wajeehafoundation@gmail.com</a></p>
 <p style="margin-top:.6rem"><a href="https://www.facebook.com/wajeehafoundation">Facebook</a> · <a href="https://www.instagram.com/wajeehafoundation">Instagram</a> · <a href="https://whatsapp.com/channel/0029VbDJ3tBDDmFcljuqDs06">WhatsApp Channel</a> · <a href="https://www.linkedin.com/in/wajeehakiran">LinkedIn</a></p>
@@ -143,6 +204,142 @@ footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
 function admText(){return "Assalamualaikum! Admission enquiry for Wajeeha Foundation.\nStudent: "+document.getElementById('sname').value+"\nProgram: "+document.getElementById('prog').value+"\nParent/Guardian: "+document.getElementById('pname').value+"\nPhone: "+document.getElementById('phone').value+"\nMessage: "+document.getElementById('msg').value;}
 document.getElementById('adm').addEventListener('submit',function(e){e.preventDefault();window.open('https://wa.me/923165996229?text='+encodeURIComponent(admText()),'_blank');});
 document.getElementById('emailBtn').addEventListener('click',function(){window.location.href='mailto:wajeehafoundation@gmail.com?subject='+encodeURIComponent('Admission Enquiry')+'&body='+encodeURIComponent(admText());});
+
+// ---- Online Quiz ----
+var QUIZ=[
+ {q:"What is 15% of 200?",o:["20","25","30","35"],a:2},
+ {q:"What is the chemical formula of water?",o:["CO2","H2O","O2","NaCl"],a:1},
+ {q:"Choose the synonym of 'happy'.",o:["Sad","Joyful","Angry","Tired"],a:1},
+ {q:"What is the capital of Pakistan?",o:["Karachi","Lahore","Islamabad","Peshawar"],a:2},
+ {q:"What is 7 x 8?",o:["54","56","63","48"],a:1},
+ {q:"Which planet is called the Red Planet?",o:["Venus","Jupiter","Mars","Saturn"],a:2},
+ {q:"What is the past tense of 'go'?",o:["Goes","Went","Gone to","Going"],a:1},
+ {q:"Which is the largest ocean on Earth?",o:["Atlantic","Indian","Arctic","Pacific"],a:3},
+ {q:"What is the square root of 144?",o:["11","12","14","16"],a:1},
+ {q:"Which gas do plants absorb from the air?",o:["Oxygen","Nitrogen","Carbon dioxide","Hydrogen"],a:2}
+];
+var quizForm=document.getElementById('quizForm');
+QUIZ.forEach(function(item,i){
+ var d=document.createElement('div');d.className='q';
+ var html='<p>'+(i+1)+'. '+item.q+'</p>';
+ item.o.forEach(function(opt,j){html+='<label><input type="radio" name="q'+i+'" value="'+j+'"> '+opt+'</label>';});
+ d.innerHTML=html;quizForm.appendChild(d);
+});
+document.getElementById('quizCheck').addEventListener('click',function(){
+ var score=0;
+ QUIZ.forEach(function(item,i){
+  var sel=quizForm.querySelector('input[name="q'+i+'"]:checked');
+  var labels=quizForm.querySelectorAll('input[name="q'+i+'"]');
+  labels.forEach(function(r){r.parentNode.classList.remove('correct','wrong');});
+  labels[item.a].parentNode.classList.add('correct');
+  if(sel){if(parseInt(sel.value,10)===item.a){score++;}else{sel.parentNode.classList.add('wrong');}}
+ });
+ var pct=Math.round(score/QUIZ.length*100);
+ document.getElementById('quizResult').textContent='Your score: '+score+' / '+QUIZ.length+' ('+pct+'%)'+(pct>=80?' — Excellent!':pct>=50?' — Good, keep practising!':' — Keep practising, you can do it!');
+ document.getElementById('quizRetake').style.display='inline-block';
+});
+document.getElementById('quizRetake').addEventListener('click',function(){
+ quizForm.reset();
+ quizForm.querySelectorAll('label').forEach(function(l){l.classList.remove('correct','wrong');});
+ document.getElementById('quizResult').textContent='';
+ this.style.display='none';
+});
+
+// ---- Daily MCQ + Study Tip ----
+var DAILY=[
+ {q:"What is 9 + 6 x 2?",o:["30","21","24","18"],a:1},
+ {q:"Which organ pumps blood in the body?",o:["Liver","Brain","Heart","Lung"],a:2},
+ {q:"Choose the correct spelling.",o:["Enviroment","Environment","Envirenment","Enviornment"],a:1},
+ {q:"How many days are there in a leap year?",o:["364","365","366","367"],a:2},
+ {q:"What is 100 divided by 4?",o:["20","25","30","40"],a:1},
+ {q:"Which gas do we breathe in to live?",o:["Carbon dioxide","Oxygen","Nitrogen","Helium"],a:1},
+ {q:"What is the plural of 'child'?",o:["Childs","Children","Childes","Childrens"],a:1},
+ {q:"Which is the longest river in Pakistan?",o:["Jhelum","Chenab","Indus","Ravi"],a:2},
+ {q:"What is 5 squared?",o:["10","15","20","25"],a:3},
+ {q:"At what temperature does water boil at sea level?",o:["90°C","100°C","110°C","120°C"],a:1},
+ {q:"Choose the antonym of 'brave'.",o:["Bold","Cowardly","Strong","Fearless"],a:1},
+ {q:"How many sides does a hexagon have?",o:["5","6","7","8"],a:1},
+ {q:"Which vitamin do we get from sunlight?",o:["Vitamin A","Vitamin B","Vitamin C","Vitamin D"],a:3},
+ {q:"What is 3/4 of 80?",o:["40","50","60","70"],a:2},
+ {q:"Who wrote the national anthem of Pakistan (lyrics)?",o:["Allama Iqbal","Hafeez Jalandhari","Faiz Ahmed Faiz","Ahmed Faraz"],a:1},
+ {q:"Which is the smallest prime number?",o:["0","1","2","3"],a:2},
+ {q:"What do bees produce?",o:["Milk","Silk","Honey","Wax only"],a:2},
+ {q:"Choose the correct sentence.",o:["She go to school.","She goes to school.","She going school.","She gone school."],a:1},
+ {q:"How many minutes are there in 2.5 hours?",o:["120","140","150","160"],a:2},
+ {q:"Which metal is liquid at room temperature?",o:["Iron","Mercury","Copper","Aluminium"],a:1},
+ {q:"What is the next number: 2, 4, 8, 16, ...?",o:["20","24","32","18"],a:2},
+ {q:"Which continent is Pakistan in?",o:["Africa","Europe","Asia","Australia"],a:2},
+ {q:"What is 45 - 17?",o:["26","27","28","29"],a:2},
+ {q:"Which part of the plant makes food?",o:["Root","Stem","Leaf","Flower"],a:2},
+ {q:"Choose the synonym of 'quick'.",o:["Slow","Fast","Weak","Late"],a:1},
+ {q:"How many months have 31 days?",o:["5","6","7","8"],a:2},
+ {q:"What is 12 x 12?",o:["124","132","144","154"],a:2},
+ {q:"Which instrument measures temperature?",o:["Barometer","Thermometer","Speedometer","Altimeter"],a:1},
+ {q:"What is the past tense of 'teach'?",o:["Teached","Taught","Teaching","Teaches"],a:1},
+ {q:"Which is the largest mammal in the world?",o:["Elephant","Blue whale","Giraffe","Horse"],a:1}
+];
+var TIPS=[
+ "Revise today's lesson the same day — memory becomes strong.",
+ "Study 25 minutes, rest 5 minutes. Repeat.",
+ "Write 5 points from memory after reading a topic.",
+ "Solve 10 MCQs daily of the topic you studied.",
+ "Hard subject first, easy subject last.",
+ "Revise formulas every morning for 5 minutes.",
+ "Teach a topic to a friend — teaching fixes it in your mind.",
+ "Keep your phone away during study time.",
+ "Make short notes in your own words.",
+ "Sleep well before an exam; a fresh mind recalls better.",
+ "Practise past papers with a timer.",
+ "Underline key words in every question before answering.",
+ "Revise the whole week on Sunday — no new topic.",
+ "Ask 'why' for every answer; understanding beats memorising."
+];
+(function(){
+ var now=new Date();
+ var dayNum=Math.floor(Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())/86400000);
+ var item=DAILY[dayNum%DAILY.length];
+ var tip=TIPS[dayNum%TIPS.length];
+ document.getElementById('dailyDate').textContent=now.toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+ document.getElementById('dailyQ').textContent=item.q;
+ document.getElementById('dailyOpts').innerHTML=item.o.map(function(o,i){return '<p>'+String.fromCharCode(65+i)+'. '+o+'</p>';}).join('');
+ document.getElementById('dailyTip').textContent=tip;
+ document.getElementById('dailyReveal').addEventListener('click',function(){
+  var a=document.getElementById('dailyAnswer');
+  a.textContent='Correct answer: '+String.fromCharCode(65+item.a)+'. '+item.o[item.a];
+  a.style.display='block';
+ });
+})();
+
+// ---- Urdu / English toggle ----
+var UR={
+ tagline:"سیکھیں۔ بنائیں۔ کمائیں۔",
+ heroSub:"اسکولنگ، شام کی کوچنگ، ڈیجیٹل لرننگ اور ڈیجیٹل مہارتیں — کلاس روم میں، آن لائن، اور ہماری اپنی تعلیمی ایپس کے ذریعے۔",
+ apply:"داخلے کے لیے درخواست دیں", waUs:"واٹس ایپ کریں",
+ navAbout:"تعارف",navNews:"خبریں",navPrograms:"پروگرام",navCourses:"کورسز",navFees:"فیس",navQuiz:"کوئز",navDaily:"روزانہ سوال",navResults:"نتائج",navGallery:"گیلری",navVideos:"ویڈیوز",navApps:"ایپس",navFounder:"بانی",navFaq:"سوالات",navAdmission:"داخلہ",navContact:"رابطہ",
+ hAbout:"ہمارا تعارف",hNews:"خبریں اور اعلانات",hPrograms:"ہمارے پروگرام",hFees:"فیس، اوقات اور مقام",
+ hResults:"نتائج اور کامیابیاں",hGallery:"گیلری",hVideos:"دیکھیں اور سیکھیں",hApps:"ہماری تعلیمی ایپس",
+ hNotes:"مفت نوٹس اور ڈاؤن لوڈز",hSponsor:"طالب علم کی کفالت",hAdmission:"داخلہ فارم",hContact:"رابطہ کریں",
+ hQuiz:"آن لائن کوئز",hDaily:"روزانہ سوال اور مطالعہ ٹپ",hFaq:"عام سوالات",
+ about1:"وجیہہ فاؤنڈیشن پاکستان کا ایک تعلیمی ادارہ ہے، جس کی بانی وجیہہ کرن ہیں — معلمہ، سافٹ ویئر انجینئر، اساتذہ کی تربیت کار اور ریاضی کی معلمہ۔",
+ about2:"ہم طلبہ کو پاکستان اور بین الاقوامی سطح پر، بالمشافہ اور آن لائن سیکھنے میں مدد دیتے ہیں، مضبوط کلاس روم تدریس کو جدید ڈیجیٹل اوزاروں اور فاؤنڈیشن کی اپنی بنائی ہوئی ایپس کے ساتھ ملا کر۔",
+ meetFounder:"ہماری بانی سے ملیں",viewCourses:"کورسز دیکھیں",
+ quizIntro:"تمام 10 سوالات کے جواب دیں، پھر اسکور چیک کریں۔ ریاضی، سائنس، انگریزی اور عمومی معلومات۔",
+ checkScore:"اسکور چیک کریں",retake:"دوبارہ کوئز دیں",showAnswer:"جواب دکھائیں",studyTip:"آج کی مطالعہ ٹپ:"
+};
+var EN={};
+document.querySelectorAll('[data-i18n]').forEach(function(el){EN[el.getAttribute('data-i18n')]=el.textContent;});
+var urduOn=false;
+document.getElementById('langBtn').addEventListener('click',function(){
+ urduOn=!urduOn;
+ document.querySelectorAll('[data-i18n]').forEach(function(el){
+  var k=el.getAttribute('data-i18n');
+  if(urduOn&&UR[k]){el.textContent=UR[k];}else if(EN[k]){el.textContent=EN[k];}
+ });
+ document.documentElement.lang=urduOn?'ur':'en';
+ document.documentElement.dir=urduOn?'rtl':'ltr';
+ document.body.classList.toggle('urdu',urduOn);
+ this.textContent=urduOn?'English':'اردو';
+});
 </script>
 </body>
 </html>
