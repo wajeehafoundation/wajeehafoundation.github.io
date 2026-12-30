@@ -3,22 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wajeeha Foundation — Learn. Create. Earn.</title>
-<meta name="description" content="Wajeeha Foundation: schooling Playgroup to Class 10, evening coaching up to FSc, digital learning online and in-person, digital skills and educational apps. Rawalpindi, Pakistan.">
+<title>Wajeeha Foundation — School, Coaching & Digital Learning in Rawalpindi</title>
+<meta name="description" content="Wajeeha Foundation, Rawalpindi: schooling Playgroup to Class 10, evening coaching up to FSc, digital learning online and in-person, digital skills courses and educational apps. Learn. Create. Earn.">
+<meta name="keywords" content="Wajeeha Foundation, school Rawalpindi, coaching Rawalpindi, online classes Pakistan, digital skills, MCQ apps, Wajeeha AI">
+<meta property="og:title" content="Wajeeha Foundation — Learn. Create. Earn.">
+<meta property="og:description" content="Schooling, evening coaching, digital learning, digital skills and educational apps.">
+<meta property="og:image" content="https://wajeehafoundation.github.io/logo.png">
+<meta property="og:url" content="https://wajeehafoundation.github.io/">
+<meta property="og:type" content="website">
 <link rel="icon" href="logo.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"Wajeeha Foundation","url":"https://wajeehafoundation.github.io/","logo":"https://wajeehafoundation.github.io/logo.png","email":"wajeehafoundation@gmail.com","telephone":"+923165996229","address":{"@type":"PostalAddress","addressLocality":"Rawalpindi","addressCountry":"PK"},"founder":{"@type":"Person","name":"Wajeeha Kiran"},"sameAs":["https://www.facebook.com/wajeehafoundation","https://www.instagram.com/wajeehafoundation","https://www.linkedin.com/in/wajeehakiran"]}
+</script>
 <style>
 :root{--green:#0b3d2e;--green2:#116149;--gold:#c9a227;--cream:#fbf7ec;--ink:#1c2a24;--muted:#5a6b62}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Georgia,'Times New Roman',serif;color:var(--ink);background:var(--cream);line-height:1.6}
 header{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;text-align:center;padding:3rem 1.25rem 2.5rem}
 header img{width:150px;height:150px;border-radius:50%;border:4px solid var(--gold);object-fit:cover;background:#fff}
-header h1{font-size:2.4rem;letter-spacing:.02em;margin-top:1rem}
-header .tag{color:var(--gold);font-size:1.25rem;font-style:italic;margin-top:.25rem}
-header p.sub{max-width:640px;margin:1rem auto 0;color:#e8f0ea}
-.btn{display:inline-block;margin:.9rem .35rem 0;padding:.7rem 1.4rem;border-radius:999px;background:var(--gold);color:var(--green);font-weight:bold;text-decoration:none}
+header h1{font-size:2.4rem;margin-top:1rem}
+.tag{color:var(--gold);font-size:1.25rem;font-style:italic}
+.sub{max-width:640px;margin:1rem auto 0;color:#e8f0ea}
+.btn{display:inline-block;margin:.9rem .35rem 0;padding:.7rem 1.4rem;border-radius:999px;background:var(--gold);color:var(--green);font-weight:bold;text-decoration:none;border:none;cursor:pointer;font-size:1rem}
 .btn.alt{background:transparent;color:#fff;border:2px solid #fff}
-nav{background:var(--green);text-align:center;padding:.7rem;position:sticky;top:0}
-nav a{color:#fff;text-decoration:none;margin:0 .8rem;font-size:.95rem}
+nav{background:var(--green);text-align:center;padding:.7rem;position:sticky;top:0;z-index:5}
+nav a{color:#fff;text-decoration:none;margin:0 .55rem;font-size:.92rem}
 nav a:hover{color:var(--gold)}
 main{max-width:1000px;margin:0 auto;padding:2.5rem 1.25rem}
 section{margin-bottom:3rem}
@@ -27,12 +36,17 @@ h2{color:var(--green);font-size:1.7rem;border-bottom:3px solid var(--gold);displ
 .card{background:#fff;border:1px solid #e5dcc3;border-top:4px solid var(--gold);border-radius:12px;padding:1.3rem;box-shadow:0 2px 8px rgba(11,61,46,.06)}
 .card h3{color:var(--green);margin-bottom:.5rem}
 .card p{color:var(--muted);font-size:.97rem}
-.about{background:#fff;border-radius:12px;padding:1.6rem;border:1px solid #e5dcc3}
+.about,.formbox{background:#fff;border-radius:12px;padding:1.6rem;border:1px solid #e5dcc3}
+label{display:block;margin:.8rem 0 .25rem;font-weight:bold;color:var(--green)}
+input,select,textarea{width:100%;padding:.65rem;border:1px solid #cfc4a3;border-radius:8px;font-size:1rem;font-family:inherit}
+.video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .contact{background:linear-gradient(160deg,var(--green),var(--green2));color:#fff;border-radius:16px;padding:2rem;text-align:center}
-.contact h2{color:#fff;border-color:var(--gold)}
+.contact h2{color:#fff}
 .contact a{color:var(--gold)}
+.wa{position:fixed;right:18px;bottom:18px;background:#25d366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);z-index:9}
 footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
-@media(max-width:560px){header h1{font-size:1.9rem}nav a{margin:0 .45rem;font-size:.85rem}}
+@media(max-width:560px){header h1{font-size:1.9rem}nav a{margin:0 .35rem;font-size:.82rem}}
 </style>
 </head>
 <body>
@@ -41,54 +55,92 @@ footer{text-align:center;color:var(--muted);padding:1.5rem;font-size:.9rem}
 <h1>Wajeeha Foundation</h1>
 <div class="tag">Learn. Create. Earn.</div>
 <p class="sub">Schooling, evening coaching, digital learning and digital skills — in the classroom, online, and through our own educational apps.</p>
-<a class="btn" href="#contact">Contact Us</a>
-<a class="btn alt" href="#apps">Our Apps</a>
+<a class="btn" href="#admission">Apply for Admission</a>
+<a class="btn alt" href="https://wa.me/923165996229?text=Assalamualaikum!%20I%20want%20information%20about%20Wajeeha%20Foundation.">WhatsApp Us</a>
 </header>
 <nav>
-<a href="#about">About</a><a href="#programs">Programs</a><a href="#apps">Apps</a><a href="#contact">Contact</a>
+<a href="#about">About</a><a href="#programs">Programs</a><a href="#fees">Fees</a><a href="#results">Results</a><a href="#gallery">Gallery</a><a href="#videos">Videos</a><a href="#apps">Apps</a><a href="#admission">Admission</a><a href="#contact">Contact</a>
 </nav>
 <main>
-<section id="about">
-<h2>About Us</h2>
-<div class="about">
-<p>Wajeeha Foundation is an educational organisation in Pakistan, founded by <strong>Wajeeha Kiran</strong> — educator, software engineer, teacher trainer and mathematics educator.</p>
-<p style="margin-top:.8rem">We help students learn in person and online, in Pakistan and internationally, combining strong classroom teaching with modern digital tools and apps built by the Foundation itself.</p>
-</div>
-</section>
-<section id="programs">
-<h2>Our Programs</h2>
-<div class="grid">
-<div class="card"><h3>Schooling</h3><p>Playgroup to Class 10, with concept-based teaching and regular assessment.</p></div>
+<section id="about"><h2>About Us</h2>
+<div class="about"><p>Wajeeha Foundation is an educational organisation in Pakistan, founded by <strong>Wajeeha Kiran</strong> — educator, software engineer, teacher trainer and mathematics educator.</p>
+<p style="margin-top:.8rem">We help students learn in person and online, in Pakistan and internationally, combining strong classroom teaching with modern digital tools and apps built by the Foundation itself.</p></div></section>
+
+<section id="programs"><h2>Our Programs</h2><div class="grid">
+<div class="card"><h3>Schooling</h3><p>Playgroup to Class 10, concept-based teaching with regular assessment.</p></div>
 <div class="card"><h3>Evening Coaching</h3><p>Focused coaching up to FSc for board-exam success.</p></div>
 <div class="card"><h3>Digital Learning</h3><p>Online and in-person learning for students in Pakistan and abroad.</p></div>
 <div class="card"><h3>Digital Skills</h3><p>AI tools, graphic design, video editing and office skills for earning and careers.</p></div>
-</div>
-</section>
-<section id="apps">
-<h2>Our Educational Apps</h2>
-<div class="grid">
+</div></section>
+
+<section id="fees"><h2>Fees, Timings &amp; Location</h2><div class="grid">
+<div class="card"><h3>Schooling</h3><p>Playgroup – Class 10<br>Fees &amp; timings: contact us for the latest details.</p></div>
+<div class="card"><h3>Evening Coaching</h3><p>Up to FSc, evening batches<br>Fees &amp; timings: contact us for the latest details.</p></div>
+<div class="card"><h3>Digital Skills</h3><p>AI tools, design, video editing, office skills<br>Course fees: contact us.</p></div>
+<div class="card"><h3>Location</h3><p>Rawalpindi, Pakistan<br><a href="https://www.google.com/maps/search/Rawalpindi">Open in Google Maps</a><br>Call / WhatsApp: <a href="tel:+923165996229">0316 5996229</a></p></div>
+</div></section>
+
+<section id="results"><h2>Results &amp; Achievements</h2><div class="grid">
+<div class="card"><h3>Board-Focused Preparation</h3><p>Chapter tests, revision plans and past-paper practice for Grade 9–12 board exams.</p></div>
+<div class="card"><h3>Our Own MCQ Banks</h3><p>Tens of thousands of MCQs prepared by the Foundation for Grades 8–12 and government job tests.</p></div>
+<div class="card"><h3>Digital Classrooms</h3><p>Smart, interactive lessons where students see concepts come alive, not just copy them.</p></div>
+</div></section>
+
+<section id="gallery"><h2>Gallery</h2><div class="grid">
+<div class="card"><h3>Instagram</h3><p>Daily study tips, classroom moments and Foundation updates.</p><p><a href="https://www.instagram.com/wajeehafoundation">See our Instagram →</a></p></div>
+<div class="card"><h3>Facebook</h3><p>Announcements, events and student activities.</p><p><a href="https://www.facebook.com/wajeehafoundation">See our Facebook →</a></p></div>
+<div class="card"><h3>WhatsApp Channel</h3><p>Updates and announcements on WhatsApp.</p><p><a href="https://whatsapp.com/channel/0029VbDJ3tBDDmFcljuqDs06">Join the channel →</a></p></div>
+</div></section>
+
+<section id="videos"><h2>Watch &amp; Learn</h2><div class="grid">
+<div class="video"><iframe src="https://www.youtube.com/embed/BpXU-6DTGtA" title="Claude for Students" allowfullscreen loading="lazy"></iframe></div>
+<div class="video"><iframe src="https://www.youtube.com/embed/KakiyklNsjI" title="NotebookLM for Students" allowfullscreen loading="lazy"></iframe></div>
+</div></section>
+
+<section id="apps"><h2>Our Educational Apps</h2><div class="grid">
 <div class="card"><h3>Topper's Choice MCQs</h3><p>Grade 8, 9, 10, 11 and 12 board-exam MCQ practice.</p></div>
 <div class="card"><h3>PPSC / FPSC / Govt Jobs MCQs</h3><p>Past-paper style practice for government job tests.</p></div>
 <div class="card"><h3>Math City</h3><p>A learning game where children build a city by solving maths problems.</p></div>
 <div class="card"><h3>Wajeeha AI</h3><p>A general AI assistant with study tools and a How to Earn Money planner.</p></div>
 <div class="card"><h3>Class-wise Learning Apps</h3><p>Early Years to Class 8: English, Urdu, Mathematics, Science and Global Perspectives.</p></div>
 <div class="card"><h3>Quran Majeed</h3><p>15 and 16 line Quran with Kanzul Iman translation.</p></div>
-</div>
-</section>
-<section id="contact">
-<div class="contact">
-<h2>Contact Us</h2>
-<p>Email: <a href="mailto:wajeehafoundation@gmail.com">wajeehafoundation@gmail.com</a></p>
-<p style="margin-top:.6rem">
-<a href="https://www.facebook.com/wajeehafoundation">Facebook</a> ·
-<a href="https://www.instagram.com/wajeehafoundation">Instagram</a> ·
-<a href="https://whatsapp.com/channel/0029VbDJ3tBDDmFcljuqDs06">WhatsApp Channel</a> ·
-<a href="https://www.linkedin.com/in/wajeehakiran">LinkedIn</a>
-</p>
+</div></section>
+
+<section id="notes"><h2>Free Notes &amp; Downloads</h2>
+<div class="about"><p>Free study tips, revision method and board-exam guidance for every student.</p>
+<p style="margin-top:.8rem"><a class="btn" href="notes.html">Open Free Study Notes</a></p></div></section>
+
+<section id="sponsor"><h2>Sponsor a Student</h2>
+<div class="about"><p>Help a deserving student continue their education. Sponsor a student's schooling, coaching or digital-skills course and change a family's future.</p>
+<p style="margin-top:.8rem"><a class="btn" href="https://wa.me/923165996229?text=Assalamualaikum!%20I%20want%20to%20sponsor%20a%20student%20at%20Wajeeha%20Foundation.">Sponsor on WhatsApp</a>
+<a class="btn" href="mailto:wajeehafoundation@gmail.com?subject=Sponsor%20a%20Student">Sponsor by Email</a></p></div></section>
+
+<section id="admission"><h2>Admission Form</h2>
+<div class="formbox">
+<form id="adm">
+<label>Student Name</label><input id="sname" required>
+<label>Class / Program</label>
+<select id="prog"><option>Schooling (Playgroup – Class 10)</option><option>Evening Coaching (up to FSc)</option><option>Digital Learning (Online)</option><option>Digital Skills Course</option></select>
+<label>Parent / Guardian Name</label><input id="pname">
+<label>Mobile / WhatsApp Number</label><input id="phone" required>
+<label>Message</label><textarea id="msg" rows="3"></textarea>
+<button class="btn" type="submit">Send on WhatsApp</button>
+<button class="btn" type="button" id="emailBtn">Send by Email</button>
+</form></div></section>
+
+<section id="contact"><div class="contact"><h2>Contact Us</h2>
+<p>Call / WhatsApp: <a href="tel:+923165996229">0316 5996229</a></p>
+<p style="margin-top:.5rem">Email: <a href="mailto:wajeehafoundation@gmail.com">wajeehafoundation@gmail.com</a></p>
+<p style="margin-top:.6rem"><a href="https://www.facebook.com/wajeehafoundation">Facebook</a> · <a href="https://www.instagram.com/wajeehafoundation">Instagram</a> · <a href="https://whatsapp.com/channel/0029VbDJ3tBDDmFcljuqDs06">WhatsApp Channel</a> · <a href="https://www.linkedin.com/in/wajeehakiran">LinkedIn</a></p>
 <p style="margin-top:.6rem">Rawalpindi, Pakistan</p>
-</div>
-</section>
+</div></section>
 </main>
 <footer>© Wajeeha Foundation — Learn. Create. Earn.</footer>
+<a class="wa" href="https://wa.me/923165996229?text=Assalamualaikum!%20I%20want%20information%20about%20Wajeeha%20Foundation." aria-label="Chat on WhatsApp">💬</a>
+<script>
+function admText(){return "Assalamualaikum! Admission enquiry for Wajeeha Foundation.\nStudent: "+document.getElementById('sname').value+"\nProgram: "+document.getElementById('prog').value+"\nParent/Guardian: "+document.getElementById('pname').value+"\nPhone: "+document.getElementById('phone').value+"\nMessage: "+document.getElementById('msg').value;}
+document.getElementById('adm').addEventListener('submit',function(e){e.preventDefault();window.open('https://wa.me/923165996229?text='+encodeURIComponent(admText()),'_blank');});
+document.getElementById('emailBtn').addEventListener('click',function(){window.location.href='mailto:wajeehafoundation@gmail.com?subject='+encodeURIComponent('Admission Enquiry')+'&body='+encodeURIComponent(admText());});
+</script>
 </body>
 </html>
